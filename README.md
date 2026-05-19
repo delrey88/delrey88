@@ -1,43 +1,90 @@
-# 👋 Olá, eu sou Wellington D’el Rey  
+# 👋 Olá, eu sou Wellington D'el Rey
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** e iniciante no mundo da programação.  
-Criei este espaço no GitHub para organizar meus estudos, praticar projetos simples e mostrar minha evolução como desenvolvedor.  
+<div align="center">
 
-Estou no começo da jornada, aprendendo a lógica de programação e explorando linguagens como **Python** e **JavaScript**, além de conceitos básicos de front-end. Meu objetivo é praticar todos os dias e transformar o que aprendo em pequenos projetos práticos.
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1A6FFF&center=true&vCenter=true&width=500&lines=Desenvolvedor+em+formação+🚀;Análise+e+Desenvolvimento+de+Sistemas;Transformando+ideias+em+código+💡)
+
+</div>
+
+---
+
+## 🙋 Sobre mim
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia e em constante evolução como desenvolvedor. Acredito que a melhor forma de aprender é **construindo projetos reais** — cada linha de código é um passo a mais na jornada.
+
+- 📍 São Paulo, Brasil
+- 🎓 Cursando ADS
+- 💼 Fundador da **D'el Rey Systems Solutions**
+- 🌱 Aprendendo todos os dias: Python, JavaScript, HTML/CSS
+- 🎯 Objetivo: me tornar um desenvolvedor fullstack
 
 ---
 
 ## 🚀 Tecnologias que estou aprendendo
-- **Linguagens:** Python, JavaScript  
-- **Front-end:** HTML, CSS, React (iniciante)  
-- **Versionamento:** Git & GitHub  
-- **Banco de Dados:** MySQL (básico)  
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
 
 ---
 
-## 📌 Projetos Iniciais
-- **[Calculadora de Orçamento Pessoal](https://github.com/SEU_USUARIO/finance-app)**  
-  Meu primeiro projeto em **React**, criado para treinar conceitos básicos de front-end. Permite registrar despesas e visualizar um resumo mensal.  
+## 💈 Projetos em Destaque
 
-- **[Exercícios em Python](https://github.com/SEU_USUARIO/python-exercicios)**  
-  Repositório com exercícios básicos que faço durante os estudos. Ajuda a praticar lógica e melhorar cada dia um pouco.  
+### 🏆 Sistema de Caixa — Luis & Bruno Barbershop
+> Sistema completo de controle de caixa para barbearia, desenvolvido 100% em HTML, CSS e JavaScript puro.
+
+**Funcionalidades:**
+- ✅ Caixa individual por barbeiro
+- ✅ Registro de serviços com valores editáveis
+- ✅ Formas de pagamento: PIX, Dinheiro e Cartão
+- ✅ Fechamento do dia com resumo detalhado
+- ✅ Histórico por calendário
+- ✅ PIN de segurança para exclusões
+- ✅ 100% offline — funciona sem internet
+- ✅ Dados salvos no navegador (LocalStorage)
+
+**Tecnologias:** `HTML5` `CSS3` `JavaScript` `LocalStorage`
+
+🔗 [Ver projeto](https://delrey88.github.io/barbearia-caixa/barbearia_caixa.html)
 
 ---
 
-## 🎯 Objetivos como iniciante
-- Consolidar fundamentos de lógica de programação.  
-- Criar projetos pequenos para praticar e aprender na prática.  
-- Aprofundar meus conhecimentos em **Python**, **JavaScript** e futuramente em **back-end**.  
-- Construir um portfólio aqui no GitHub que mostre minha evolução passo a passo.  
+## 📊 Estatísticas GitHub
+
+<div align="center">
+
+![Wellington's GitHub Stats](https://github-readme-stats.vercel.app/api?username=delrey88&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1a6fff&icon_color=1a6fff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=delrey88&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1a6fff)
+
+</div>
 
 ---
 
-## 📫 Conecte-se comigo
-- [LinkedIn](https://[linkedin.com/in/wellington-d-el-rey-7736a7381/)
-- [GitHub](https://github.com/delrey88)  
-- [E-mail](wellingtondelrey@gmail.com)  
+## 📬 Contato
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wellingtondelrey@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wellington-d-el-rey)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/delrey88)
+
+</div>
+
 ---
 
-⭐ Este perfil é o começo da minha trajetória como desenvolvedor. Cada projeto aqui representa uma etapa do aprendizado e da prática.  
-
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=delrey88&color=1a6fff&style=flat-square&label=Visitas+ao+perfil" alt="visitas"/>
+  
+  *"A jornada de mil milhas começa com um único passo."*
+</div>
