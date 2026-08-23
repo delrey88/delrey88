@@ -59,6 +59,23 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, apaixonado por tecn
 
 ---
 
+### 🚀 StudyFlow — Painel de Foco Full Stack
+> Aplicação full stack para organizar estudos com **Método Pomodoro Avançado**, painel de análise de foco e persistência na nuvem — com deploy unificado front + API + banco em uma única plataforma.
+
+**Funcionalidades:**
+- ✅ Timer Pomodoro completo: Foco (25 min) ➔ Pausas automáticas e notificações
+- ✅ Gerenciamento de tarefas com persistência em banco de dados na nuvem
+- ✅ Painel de análise de foco com gráfico de barras dos últimos 7 dias
+- ✅ Interface dark estilo "centro de comando" com anel de progresso holográfico
+- ✅ API REST própria construída como função serverless
+- ✅ Deploy unificado: React CDN + Netlify Functions + Netlify Blobs
+
+**Tecnologias:** `React` `JavaScript` `Node.js` `Netlify Functions` `Netlify Blobs` `Vite`
+
+🔗 [Ver projeto](https://studyflow-delrey.netlify.app/) · 💻 [Código-fonte](https://github.com/delrey88/studyflow)
+
+---
+
 ## 📊 Estatísticas GitHub
 
 <div align="center">
