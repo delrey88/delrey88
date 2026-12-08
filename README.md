@@ -132,9 +132,9 @@ O G10 Finanças nasceu de uma proposta de impacto social relacionada à realidad
 
 <div align="center">
 
-![Wellington's GitHub Stats](https://github-readme-stats.vercel.app/api?username=delrey88&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1a6fff&icon_color=1a6fff)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=delrey88&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=delrey88&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1a6fff)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=delrey88&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
