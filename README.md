@@ -1,3 +1,4 @@
+
 # 👋 Olá, eu sou Wellington D'el Rey
 
 <div align="center">
@@ -77,7 +78,9 @@ O G10 Finanças nasceu de uma proposta de impacto social relacionada à realidad
 - ✅ Funcionamento offline
 - ✅ Dados armazenados no navegador (LocalStorage)
 
-**Tecnologias:** `HTML5` `CSS3` `JavaScript` `LocalStorage`
+**Tecnologias:**
+
+`HTML5` `CSS3` `JavaScript` `LocalStorage`
 
 🔗 [Ver projeto](https://delrey88.github.io/barbearia-caixa/barbearia_caixa.html)
 
